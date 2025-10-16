@@ -1,0 +1,5 @@
+{
+  "name": "Mechanics Lecture Progress Tracker",
+  "description": "A sleek, minimalist single-page application to track progress through 71 mechanics lectures. Features a progress bar, completion tracking, and a satisfying confetti effect for milestones.",
+  "requestFramePermissions": []
+}
